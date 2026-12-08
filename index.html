@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio personal — project, proses belajar, dan karya kreatif." />
+  <title>Portfolio — Dilla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Kembali ke Home">d<span>.</span></a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#about">About</a>
+      <a href="#work">Selected work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="availability" href="#contact"><span class="status-dot"></span> Student portfolio</a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>PORTFOLIO / 2026</span><span class="eyebrow-line"></span><span>SMK RPL STUDENT</span></p>
+        <h1>Learning to build.<br><em>Creating with</em><br>intention<span class="pink">.</span></h1>
+        <p class="hero-desc">Hai, aku Dilla — siswa Rekayasa Perangkat Lunak yang sedang mengeksplorasi web development, visual design, dan karya digital.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="text-link" href="#about">A little about me <span>↗</span></a>
+        </div>
+        <div class="hero-footnote"><span>BASED IN JAKARTA, ID</span><span>CURIOUS BY NATURE ✳</span></div>
+      </div>
+      <div class="hero-art" aria-label="Dekorasi abstrak burgundy dan dusty pink">
+        <div class="art-topline"><span>FIG. 01</span><span>STUDIES IN PROGRESS</span></div>
+        <img class="flourish-art" src="flourish-pink.png" alt="" aria-hidden="true" /><div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="art-ring"></div>
+        <div class="art-cross">✳</div>
+        <div class="art-caption"><span>COLLECTING IDEAS</span><span>— VOL. 01</span></div>
+        <div class="vertical-label">DESIGN / CODE / LEARN</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Bidang yang sedang dipelajari">
+      <div class="ticker-track"><span>WEB DEVELOPMENT ✳</span><span>VISUAL STORYTELLING ✳</span><span>UI / UX EXPLORATION ✳</span><span>LEARNING IN PUBLIC ✳</span><span>WEB DEVELOPMENT ✳</span><span>VISUAL STORYTELLING ✳</span></div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="section-label"><span>01 / ABOUT</span><span class="section-rule"></span></div>
+      <div class="about-grid">
+        <h2>Still learning,<br><em>always making.</em></h2>
+        <div class="about-copy">
+          <p>Aku percaya setiap project adalah kesempatan untuk mencoba sesuatu yang baru. Di jurusan RPL, aku belajar memahami cara kerja website dan aplikasi, sambil mengembangkan ketertarikan pada desain dan penyampaian ide.</p>
+          <p>Portofolio ini mengumpulkan proses, project sekolah, dan karya kreatifku — termasuk hal-hal yang masih terus aku pelajari.</p>
+          <div class="skill-list"><span>HTML & CSS</span><span>JavaScript</span><span>UI / UX</span><span>Documentation</span><span>Video Editing</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section-wrap" id="work">
+      <div class="section-label"><span>02 / SELECTED WORK</span><span class="section-rule"></span><span class="muted">A few things I've been working on</span></div>
+      <div class="work-heading"><h2>Made, learned<br><em>& documented.</em></h2><p>Project sekolah, eksplorasi desain, dan karya lain yang menunjukkan proses belajarku.</p></div>
+      <div class="filters" role="group" aria-label="Filter kategori project">
+        <button class="filter active" data-filter="all">All work <span>06</span></button>
+        <button class="filter" data-filter="development">Development</button>
+        <button class="filter" data-filter="design">UI / UX</button>
+        <button class="filter" data-filter="creative">Creative</button>
+        <button class="filter" data-filter="organization">Organization</button>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card project-featured" data-category="development">
+          <div class="project-visual visual-cashier"><span class="visual-index">PROJECT 001</span><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i><span>warung.seblak</span></div><div class="mock-content"><div class="mock-side"></div><div class="mock-main"><small>MENU HARI INI</small><b>Kelola Barang</b><div class="mock-row"></div><div class="mock-row short"></div><div class="mock-pill"></div></div></div></div><span class="visual-stamp">CRUD<br>STUDY</span></div>
+          <div class="project-meta"><span>01 — DEVELOPMENT</span><span>WEB APP</span></div>
+          <h3>Warung Seblak <span>↗</span></h3>
+          <p>Eksplorasi aplikasi kasir dan pengelolaan barang. <em>Ganti deskripsi ini dengan kontribusi dan fitur yang benar-benar kamu buat.</em></p>
+          <div class="tag-row"><span>Nuxt</span><span>Laravel</span><span>MySQL</span></div>
+        </article>
+        <article class="project-card" data-category="design">
+          <div class="project-visual visual-ui"><span class="visual-index">PROJECT 002</span><div class="ui-sheet"><span class="ui-kicker">A DIGITAL JOURNAL</span><b>Make room<br>for growth.</b><div class="ui-lines"></div><div class="ui-circle">✳</div></div><span class="visual-note">UI STUDY<br>№ 02</span></div>
+          <div class="project-meta"><span>02 — UI / UX</span><span>INTERFACE</span></div>
+          <h3>Journal App Concept <span>↗</span></h3>
+          <p>Konsep antarmuka untuk pengalaman pencatatan yang lebih rapi dan nyaman.</p>
+          <div class="tag-row"><span>Figma</span><span>UI Design</span></div>
+        </article>
+        <article class="project-card" data-category="development">
+          <div class="project-visual visual-vote"><span class="visual-index">PROJECT 003</span><div class="vote-poster"><small>PEMILOS / DIGITAL</small><b>Your voice<br>matters.</b><div class="vote-bars"><i></i><i></i><i></i></div><span>ONE STUDENT · ONE VOTE</span></div></div>
+          <div class="project-meta"><span>03 — DEVELOPMENT</span><span>SCHOOL PROJECT</span></div>
+          <h3>E-Voting Pemilos <span>↗</span></h3>
+          <p>Project pemilihan digital dengan validasi agar satu NIS hanya dapat memilih satu kali.</p>
+          <div class="tag-row"><span>HTML</span><span>CSS</span><span>PHP / Database*</span></div>
+        </article>
+        <article class="project-card" data-category="organization">
+          <div class="project-visual visual-docs"><span class="visual-index">PROJECT 004</span><div class="paper paper-back"></div><div class="paper paper-front"><small>OSIS / SECRETARIAT</small><b>Organized<br>with purpose.</b><div class="paper-rule"></div><span>LETTERS · NOTES · RECORDS</span></div><span class="doc-star">✳</span></div>
+          <div class="project-meta"><span>04 — ORGANIZATION</span><span>DOCUMENTATION</span></div>
+          <h3>OSIS Secretariat <span>↗</span></h3>
+          <p>Dokumentasi administrasi, pengarsipan surat, dan pengelolaan agenda kegiatan organisasi.</p>
+          <div class="tag-row"><span>Microsoft Word</span><span>Excel</span><span>Teamwork</span></div>
+        </article>
+        <article class="project-card" data-category="creative">
+          <div class="project-visual visual-video"><span class="visual-index">PROJECT 005</span><div class="video-frame"><div class="video-sun"></div><div class="video-hill hill-a"></div><div class="video-hill hill-b"></div><span>FRAME / FEELING / STORY</span></div><span class="play-mark">▶</span></div>
+          <div class="project-meta"><span>05 — CREATIVE</span><span>VIDEO</span></div>
+          <h3>Video & Visual Stories <span>↗</span></h3>
+          <p>Kumpulan eksperimen editing video, storytelling, dan eksplorasi visual.</p>
+          <div class="tag-row"><span>CapCut</span><span>Editing</span><span>Storytelling</span></div>
+        </article>
+        <article class="project-card" data-category="design">
+          <div class="project-visual visual-portfolio"><span class="visual-index">PROJECT 006</span><div class="portfolio-type">A LITTLE<br><em>bit of</em><br>everything<span>.</span></div><div class="portfolio-asterisk">✳</div><span class="portfolio-bottom">PORTFOLIO / EXPERIMENT 01</span></div>
+          <div class="project-meta"><span>06 — DESIGN</span><span>WEB CONCEPT</span></div>
+          <h3>Personal Portfolio <span>↗</span></h3>
+          <p>Website ini sendiri adalah latihan membangun identitas digital dan menyusun karya.</p>
+          <div class="tag-row"><span>Web Design</span><span>HTML</span><span>CSS</span></div>
+        </article>
+      </div>
+      <p class="project-disclaimer">Beberapa project di atas adalah hasil latihan dan eksplorasi selama proses belajar.</p>
+    </section>
+
+    <section class="closing section-wrap" id="contact">
+      <div class="section-label"><span>03 / SAY HELLO</span><span class="section-rule"></span></div>
+      <div class="closing-inner"><p class="eyebrow">HAVE A LOOK AROUND</p><h2>Good things start<br>with <em>curiosity.</em></h2><p>Masih banyak yang ingin kupelajari dan buat. Terima kasih sudah mampir.</p><a class="button button-primary" href="https://github.com/Nueeva/portfolio-dilla" target="_blank" rel="noreferrer">Find me on GitHub <span>↗</span></a></div>
+      <div class="contact-side"><span>LET'S CONNECT</span><p>Project dan proses belajarku bisa dilihat di GitHub lewat tautan di atas.</p><a href="#home">Back to top ↑</a></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="wordmark" href="#home">d<span>.</span></a><span>MADE WITH CURIOSITY · 2026</span><span>© DILLA — PORTFOLIO CONCEPT</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
